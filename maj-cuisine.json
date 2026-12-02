@@ -1,0 +1,2703 @@
+{
+"version": "2026.12.02-1",
+"catalog": [
+{
+"r": 8,
+"n": "Vin blanc",
+"f": "Vins",
+"c": "Bibox 10l",
+"u": "cubi"
+},
+{
+"r": 9,
+"n": "Vin rouge",
+"f": "Vins",
+"c": "Bibox 10l",
+"u": "cubi"
+},
+{
+"r": 12,
+"n": "Cognac cuisine",
+"f": "Alcool de cuisine",
+"c": "1 bouteille = 1 l",
+"u": "bouteille"
+},
+{
+"r": 13,
+"n": "Kirsch",
+"f": "Alcool de cuisine",
+"c": "1 bouteille = 1 l",
+"u": "bouteille"
+},
+{
+"r": 14,
+"n": "Martini Dry",
+"f": "Alcool de cuisine",
+"c": "1 bouteille = 1 l",
+"u": "bouteille"
+},
+{
+"r": 17,
+"n": "Beef Simmental 160g",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 18,
+"n": "Bœuf parisienne",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 19,
+"n": "Bœuf ragoût",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 20,
+"n": "Bœuf roastbeef",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 21,
+"n": "Bœuf, bavette",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 22,
+"n": "Bœuf, filet",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 23,
+"n": "Canard magret",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 24,
+"n": "Cheval Entrecôte",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 25,
+"n": "Chorizo piquant",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 26,
+"n": "Lapin",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 27,
+"n": "Merguez",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 28,
+"n": "Os à moelle",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 29,
+"n": "Porc, burger",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 30,
+"n": "Porc, Cordon bleu",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "pce"
+},
+{
+"r": 31,
+"n": "Porc, Cou de porc fumé",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 32,
+"n": "Porc, quasi",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 33,
+"n": "Porc, effiloché pour burger mois",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 34,
+"n": "Porc, Filet mignon",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 35,
+"n": "Porc, jambon à l'os",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 36,
+"n": "Porc, joue",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 37,
+"n": "Porc, jambon cru",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 38,
+"n": "Porc, jarret de porc salé",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 39,
+"n": "Porc, Lard fumé",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 40,
+"n": "Porc, Lard frais",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 41,
+"n": "Porc, Lard salé",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 42,
+"n": "Porc, Osso bucco",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "pce"
+},
+{
+"r": 43,
+"n": "Porc, Saucisse (purée)",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 44,
+"n": "Porc, Saucisse de Vienne",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "pce"
+},
+{
+"r": 45,
+"n": "Porc, Saucisson VD",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 46,
+"n": "Porc, Spare-ribs",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 47,
+"n": "Poulet banquet",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 48,
+"n": "Poulet fricassée",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 49,
+"n": "Poulet coquelet",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 50,
+"n": "Poulet poitrine pour burger",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 51,
+"n": "Tartare de bœuf",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 52,
+"n": "Veau émincé",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 53,
+"n": "Veau épaule",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 54,
+"n": "Veau pour blanquette",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 55,
+"n": "Veau pour rôti",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 56,
+"n": "Viande hachée bœuf-porc",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 57,
+"n": "Viande séchée",
+"f": "Boucherie et Charcuterie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 60,
+"n": "Crevettes décortiquées",
+"f": "Poissons et Crustacés",
+"c": "",
+"u": "kg"
+},
+{
+"r": 61,
+"n": "Aile de raie",
+"f": "Poissons et Crustacés",
+"c": "",
+"u": "kg"
+},
+{
+"r": 62,
+"n": "Espadon",
+"f": "Poissons et Crustacés",
+"c": "",
+"u": "kg"
+},
+{
+"r": 63,
+"n": "Fruits de mer",
+"f": "Poissons et Crustacés",
+"c": "",
+"u": "kg"
+},
+{
+"r": 64,
+"n": "Filets d'anchois",
+"f": "Poissons et Crustacés",
+"c": "1 boîte = 0.1 kg",
+"u": "boîte"
+},
+{
+"r": 65,
+"n": "Moules",
+"f": "Poissons et Crustacés",
+"c": "",
+"u": "kg"
+},
+{
+"r": 66,
+"n": "Moules à l'escabèche",
+"f": "Poissons et Crustacés",
+"c": "",
+"u": "kg"
+},
+{
+"r": 67,
+"n": "Omble chevalier",
+"f": "Poissons et Crustacés",
+"c": "",
+"u": "kg"
+},
+{
+"r": 68,
+"n": "Perches filets",
+"f": "Poissons et Crustacés",
+"c": "",
+"u": "kg"
+},
+{
+"r": 69,
+"n": "Poulpe",
+"f": "Poissons et Crustacés",
+"c": "",
+"u": "kg"
+},
+{
+"r": 70,
+"n": "Saumon frais",
+"f": "Poissons et Crustacés",
+"c": "",
+"u": "kg"
+},
+{
+"r": 71,
+"n": "Saumon mariné",
+"f": "Poissons et Crustacés",
+"c": "",
+"u": "kg"
+},
+{
+"r": 72,
+"n": "Tartare de saumon",
+"f": "Poissons et Crustacés",
+"c": "",
+"u": "kg"
+},
+{
+"r": 73,
+"n": "Thon frais",
+"f": "Poissons et Crustacés",
+"c": "",
+"u": "kg"
+},
+{
+"r": 76,
+"n": "Ail pelé frais",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "kg"
+},
+{
+"r": 77,
+"n": "Aneth",
+"f": "Fruits et Légumes",
+"c": "Sachet 100g",
+"u": "pce"
+},
+{
+"r": 78,
+"n": "Asperges vertes",
+"f": "Fruits et Légumes",
+"c": "botte 1kg",
+"u": "pce"
+},
+{
+"r": 79,
+"n": "Aubergine",
+"f": "Fruits et Légumes",
+"c": "carton 5",
+"u": "kg"
+},
+{
+"r": 80,
+"n": "Avocat",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "pce"
+},
+{
+"r": 81,
+"n": "Basilic frais",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "kg"
+},
+{
+"r": 82,
+"n": "Batavia",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "pce"
+},
+{
+"r": 83,
+"n": "Carottes",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "kg"
+},
+{
+"r": 84,
+"n": "Céleri pommes",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "kg"
+},
+{
+"r": 85,
+"n": "Célerie branche",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "kg"
+},
+{
+"r": 86,
+"n": "Champignons mélanges",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "kg"
+},
+{
+"r": 87,
+"n": "Chanterelles",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "kg"
+},
+{
+"r": 88,
+"n": "Choux de Bruxelles",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "kg"
+},
+{
+"r": 89,
+"n": "Choux rouge",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "kg"
+},
+{
+"r": 90,
+"n": "Ciboulette fraîche",
+"f": "Fruits et Légumes",
+"c": "Bouquet",
+"u": "pce"
+},
+{
+"r": 91,
+"n": "Citron jaune",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "kg"
+},
+{
+"r": 92,
+"n": "Citron vert",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "kg"
+},
+{
+"r": 93,
+"n": "Concombre",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "pce"
+},
+{
+"r": 94,
+"n": "Coriandre fraîche",
+"f": "Fruits et Légumes",
+"c": "100g",
+"u": "pce"
+},
+{
+"r": 95,
+"n": "Courges",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "kg"
+},
+{
+"r": 96,
+"n": "Courgettes",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "kg"
+},
+{
+"r": 97,
+"n": "Cresson",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "pce"
+},
+{
+"r": 98,
+"n": "Echalote",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "kg"
+},
+{
+"r": 99,
+"n": "Endives",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "kg"
+},
+{
+"r": 100,
+"n": "Fèves",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "kg"
+},
+{
+"r": 101,
+"n": "Feuilles de chêne rouge",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "pce"
+},
+{
+"r": 102,
+"n": "Grenades",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "pce"
+},
+{
+"r": 103,
+"n": "Haricots verts surfins",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "kg"
+},
+{
+"r": 104,
+"n": "Menthe fraîche",
+"f": "Fruits et Légumes",
+"c": "Sachet 100g",
+"u": "pce"
+},
+{
+"r": 105,
+"n": "Melon",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "pce"
+},
+{
+"r": 106,
+"n": "Mini pousses épinards",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "kg"
+},
+{
+"r": 107,
+"n": "Oignons",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "kg"
+},
+{
+"r": 108,
+"n": "Oignons rouge",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "kg"
+},
+{
+"r": 109,
+"n": "Olives vertes",
+"f": "Fruits et Légumes",
+"c": "440g",
+"u": "pce"
+},
+{
+"r": 110,
+"n": "Oranges",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "kg"
+},
+{
+"r": 111,
+"n": "Persil plat",
+"f": "Fruits et Légumes",
+"c": "1 sachet = 1 kg",
+"u": "sachet"
+},
+{
+"r": 112,
+"n": "Poireau vert",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "kg"
+},
+{
+"r": 113,
+"n": "Poivrons tricolores",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "kg"
+},
+{
+"r": 114,
+"n": "Pommes de terre ferme (pour pdt nature)",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "kg"
+},
+{
+"r": 115,
+"n": "Pommes de terre pour frites",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "kg"
+},
+{
+"r": 116,
+"n": "Pommes fruits",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "kg"
+},
+{
+"r": 117,
+"n": "Raisins blancs",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "kg"
+},
+{
+"r": 118,
+"n": "Romarin frais",
+"f": "Fruits et Légumes",
+"c": "1 sachet = 100g",
+"u": "sachet"
+},
+{
+"r": 119,
+"n": "Rucola",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "kg"
+},
+{
+"r": 120,
+"n": "Salade mélange",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "kg"
+},
+{
+"r": 121,
+"n": "Thym frais",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "kg"
+},
+{
+"r": 122,
+"n": "Tomates",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "kg"
+},
+{
+"r": 123,
+"n": "Tomates cherry",
+"f": "Fruits et Légumes",
+"c": "",
+"u": "kg"
+},
+{
+"r": 126,
+"n": "Beurre de cuisine",
+"f": "Produits laitiers",
+"c": "",
+"u": "kg"
+},
+{
+"r": 127,
+"n": "Beurre portion",
+"f": "Produits laitiers",
+"c": "Carton 96x10g",
+"u": "carton"
+},
+{
+"r": 128,
+"n": "Bûche de chèvre",
+"f": "Produits laitiers",
+"c": "",
+"u": "pce"
+},
+{
+"r": 129,
+"n": "Burratina",
+"f": "Produits laitiers",
+"c": "0.5",
+"u": "kg"
+},
+{
+"r": 130,
+"n": "Crème 35%",
+"f": "Produits laitiers",
+"c": "",
+"u": "l"
+},
+{
+"r": 131,
+"n": "Edam",
+"f": "Produits laitiers",
+"c": "",
+"u": "kg"
+},
+{
+"r": 132,
+"n": "Féta",
+"f": "Produits laitiers",
+"c": "",
+"u": "kg"
+},
+{
+"r": 133,
+"n": "Fromage fondue",
+"f": "Produits laitiers",
+"c": "",
+"u": "kg"
+},
+{
+"r": 134,
+"n": "Fromage frais",
+"f": "Produits laitiers",
+"c": "1 barquette = 1 kg",
+"u": "barquette"
+},
+{
+"r": 135,
+"n": "Mascarpone 500g",
+"f": "Produits laitiers",
+"c": "1 pce = 0.5 kg",
+"u": "pce"
+},
+{
+"r": 136,
+"n": "Mozzarella râpé",
+"f": "Produits laitiers",
+"c": "",
+"u": "kg"
+},
+{
+"r": 137,
+"n": "Œufs entiers",
+"f": "Produits laitiers",
+"c": "",
+"u": "pce"
+},
+{
+"r": 138,
+"n": "Œufs entiers liquide",
+"f": "Produits laitiers",
+"c": "",
+"u": "l"
+},
+{
+"r": 139,
+"n": "Parmesan rapé",
+"f": "Produits laitiers",
+"c": "",
+"u": "kg"
+},
+{
+"r": 140,
+"n": "Pâte à gâteau bleue",
+"f": "Produits laitiers",
+"c": "",
+"u": "pce"
+},
+{
+"r": 141,
+"n": "Ricotta",
+"f": "Produits laitiers",
+"c": "",
+"u": "kg"
+},
+{
+"r": 142,
+"n": "Tomme VD",
+"f": "Produits laitiers",
+"c": "",
+"u": "pce"
+},
+{
+"r": 143,
+"n": "Yogourt blanc",
+"f": "Produits laitiers",
+"c": "1 bidon = 3 kg",
+"u": "bidon"
+},
+{
+"r": 144,
+"n": "Yogourt grec",
+"f": "Produits laitiers",
+"c": "1 pot = 1 kg",
+"u": "pot"
+},
+{
+"r": 147,
+"n": "Bagel",
+"f": "Boulangerie",
+"c": "carton",
+"u": "pce"
+},
+{
+"r": 148,
+"n": "Baguette du village",
+"f": "Boulangerie",
+"c": "",
+"u": "pce"
+},
+{
+"r": 149,
+"n": "Base Flamiche",
+"f": "Boulangerie",
+"c": "",
+"u": "pce"
+},
+{
+"r": 150,
+"n": "Foccacia",
+"f": "Boulangerie",
+"c": "",
+"u": "pce"
+},
+{
+"r": 151,
+"n": "Pain burger",
+"f": "Boulangerie",
+"c": "",
+"u": "pce"
+},
+{
+"r": 152,
+"n": "Pain HotDog",
+"f": "Boulangerie",
+"c": "",
+"u": "pce"
+},
+{
+"r": 153,
+"n": "Pain kg",
+"f": "Boulangerie",
+"c": "",
+"u": "pce"
+},
+{
+"r": 154,
+"n": "Pain toast américain",
+"f": "Boulangerie",
+"c": "Sachet 900g",
+"u": "pce"
+},
+{
+"r": 155,
+"n": "Pâte à rouleau de printemps",
+"f": "Boulangerie",
+"c": "Sachet 550g",
+"u": "pce"
+},
+{
+"r": 156,
+"n": "Pâte à tartiner maison",
+"f": "Boulangerie",
+"c": "",
+"u": "kg"
+},
+{
+"r": 157,
+"n": "Wraps",
+"f": "Boulangerie",
+"c": "paquet 18",
+"u": "pce"
+},
+{
+"r": 160,
+"n": "Ail en poudre",
+"f": "Économat",
+"c": "1 sachet = 1 kg",
+"u": "sachet"
+},
+{
+"r": 161,
+"n": "Amande poudre",
+"f": "Économat",
+"c": "1 sachet = 1 kg",
+"u": "sachet"
+},
+{
+"r": 162,
+"n": "Amandes effilées",
+"f": "Économat",
+"c": "1 sachet = 1 kg",
+"u": "sachet"
+},
+{
+"r": 163,
+"n": "Amarena",
+"f": "Économat",
+"c": "1 boîte = 1 kg",
+"u": "boîte"
+},
+{
+"r": 164,
+"n": "Anis étoilé",
+"f": "Économat",
+"c": "1 boîte = 1 kg",
+"u": "boîte"
+},
+{
+"r": 165,
+"n": "Arôme vanille",
+"f": "Économat",
+"c": "Bouteille 1",
+"u": "pce"
+},
+{
+"r": 166,
+"n": "Baies de Genièvre",
+"f": "Économat",
+"c": "1 pot = 270 g",
+"u": "pot"
+},
+{
+"r": 168,
+"n": "Belfina",
+"f": "Économat",
+"c": "1 bouteille = 1 l",
+"u": "bouteille"
+},
+{
+"r": 169,
+"n": "Beurre de cacahuète",
+"f": "Économat",
+"c": "1 pot = 0.35 kg",
+"u": "pot"
+},
+{
+"r": 170,
+"n": "Biscuit Savoyard",
+"f": "Économat",
+"c": "1 sachet = 0.4 kg",
+"u": "sachet"
+},
+{
+"r": 171,
+"n": "Bolets surgelés",
+"f": "Économat",
+"c": "1 sachet = 1 kg",
+"u": "sachet"
+},
+{
+"r": 172,
+"n": "Bouillon de légumes",
+"f": "Économat",
+"c": "",
+"u": "kg"
+},
+{
+"r": 173,
+"n": "Cacahuètes salées",
+"f": "Économat",
+"c": "1 boîte = 1 kg",
+"u": "boîte"
+},
+{
+"r": 174,
+"n": "Cannelle baton",
+"f": "Économat",
+"c": "Boîte 1kg",
+"u": "pce"
+},
+{
+"r": 175,
+"n": "Cannelle moulue",
+"f": "Économat",
+"c": "Boîte 1kg",
+"u": "pce"
+},
+{
+"r": 176,
+"n": "Câpres Fruits du câprier",
+"f": "Économat",
+"c": "1 boîte = 0.25 kg",
+"u": "boîte"
+},
+{
+"r": 177,
+"n": "Câpres vinaigre",
+"f": "Économat",
+"c": "1 boîte = 0.875 kg",
+"u": "boîte"
+},
+{
+"r": 178,
+"n": "Cannoli",
+"f": "Économat",
+"c": "1 sachet = 0.25 kg",
+"u": "sachet"
+},
+{
+"r": 179,
+"n": "Cacao en poudre",
+"f": "Économat",
+"c": "1 sachet = 1 kg",
+"u": "sachet"
+},
+{
+"r": 180,
+"n": "Caramel pépittes",
+"f": "Économat",
+"c": "1 boîte = 0.54 kg",
+"u": "boîte"
+},
+{
+"r": 181,
+"n": "Céleri en poudre",
+"f": "Économat",
+"c": "1 sachet = 0.1 kg",
+"u": "sachet"
+},
+{
+"r": 182,
+"n": "Chapelure Panko",
+"f": "Économat",
+"c": "1 sachet = 1 kg",
+"u": "sachet"
+},
+{
+"r": 183,
+"n": "Chili sauce flacons",
+"f": "Économat",
+"c": "Bouteille 1",
+"u": "bouteille"
+},
+{
+"r": 184,
+"n": "Chocolat belge, couverture 54,5%",
+"f": "Économat",
+"c": "1 sachet = 2.5 kg",
+"u": "sachet"
+},
+{
+"r": 185,
+"n": "Chocolat pépittes",
+"f": "Économat",
+"c": "1 boîte = 1 kg",
+"u": "boîte"
+},
+{
+"r": 186,
+"n": "Concentré de tomate",
+"f": "Économat",
+"c": "Boîte",
+"u": "pce"
+},
+{
+"r": 187,
+"n": "Confiture figue",
+"f": "Économat",
+"c": "1 pot = 370g",
+"u": "pot"
+},
+{
+"r": 188,
+"n": "Cornichons mi-fins",
+"f": "Économat",
+"c": "1 boîte = 3.9 kg",
+"u": "boîte"
+},
+{
+"r": 189,
+"n": "Couscous",
+"f": "Économat",
+"c": "1 sachet = 5 kg",
+"u": "sachet"
+},
+{
+"r": 190,
+"n": "Cumin",
+"f": "Économat",
+"c": "Boîte 1",
+"u": "pce"
+},
+{
+"r": 191,
+"n": "Curry jaune poudre",
+"f": "Économat",
+"c": "1 boîte = 1 kg",
+"u": "boîte"
+},
+{
+"r": 192,
+"n": "Curry rouge",
+"f": "Économat",
+"c": "1 boîte = 0.4 kg",
+"u": "boîte"
+},
+{
+"r": 193,
+"n": "Demi-glace",
+"f": "Économat",
+"c": "Sachet 3.5kg",
+"u": "pce"
+},
+{
+"r": 194,
+"n": "Farine",
+"f": "Économat",
+"c": "1 sachet = 1 kg",
+"u": "sachet"
+},
+{
+"r": 195,
+"n": "Feuille de laurier",
+"f": "Économat",
+"c": "Boîte 500g",
+"u": "pce"
+},
+{
+"r": 196,
+"n": "Fumet de poisson",
+"f": "Économat",
+"c": "Boîte 900g",
+"u": "pce"
+},
+{
+"r": 197,
+"n": "Gélatine feuille",
+"f": "Économat",
+"c": "Sachet 1",
+"u": "pce"
+},
+{
+"r": 198,
+"n": "Gingembre moulu",
+"f": "Économat",
+"c": "Sachet 1kg",
+"u": "pce"
+},
+{
+"r": 199,
+"n": "Girofle",
+"f": "Économat",
+"c": "1 pot = 300 g",
+"u": "pot"
+},
+{
+"r": 200,
+"n": "Graines pour salade",
+"f": "Économat",
+"c": "1 sachet = 1 kg",
+"u": "sachet"
+},
+{
+"r": 201,
+"n": "Graisse de bœuf",
+"f": "Économat",
+"c": "1 carton = 10 kg",
+"u": "carton"
+},
+{
+"r": 202,
+"n": "Harissa",
+"f": "Économat",
+"c": "1 boîte = 0.75 kg",
+"u": "boîte"
+},
+{
+"r": 203,
+"n": "Herbes de Provence",
+"f": "Économat",
+"c": "1 sachet = 1 kg",
+"u": "sachet"
+},
+{
+"r": 204,
+"n": "Huile d'arachide bibox de 20lt",
+"f": "Économat",
+"c": "",
+"u": "pce"
+},
+{
+"r": 205,
+"n": "Huile d'olive bouteille de 5lt",
+"f": "Économat",
+"c": "",
+"u": "l"
+},
+{
+"r": 206,
+"n": "Ketchup bidon 5,25kg",
+"f": "Économat",
+"c": "",
+"u": "pce"
+},
+{
+"r": 207,
+"n": "Ketchup Reitzel sachets portions",
+"f": "Économat",
+"c": "Boîte 1",
+"u": "pce"
+},
+{
+"r": 208,
+"n": "Lait coco",
+"f": "Économat",
+"c": "1 bouteille = 1 l",
+"u": "bouteille"
+},
+{
+"r": 209,
+"n": "Lentilles vertes",
+"f": "Économat",
+"c": "1 sachet = 2.5 kg",
+"u": "sachet"
+},
+{
+"r": 210,
+"n": "Levure sèche",
+"f": "Économat",
+"c": "sachets 1",
+"u": "pce"
+},
+{
+"r": 211,
+"n": "Mayonnaise Reitzel sachet portions",
+"f": "Économat",
+"c": "Boîte 1",
+"u": "carton"
+},
+{
+"r": 212,
+"n": "Mayonnaise Thomy à salade bidon 10kg",
+"f": "Économat",
+"c": "",
+"u": "pce"
+},
+{
+"r": 213,
+"n": "Maïzena",
+"f": "Économat",
+"c": "boîte 1",
+"u": "pce"
+},
+{
+"r": 214,
+"n": "Meringue",
+"f": "Économat",
+"c": "1 boîte = 1 kg",
+"u": "boîte"
+},
+{
+"r": 215,
+"n": "Miel liquide",
+"f": "Économat",
+"c": "1 bouteille = 2.8 kg",
+"u": "bouteille"
+},
+{
+"r": 216,
+"n": "Morilles sec",
+"f": "Économat",
+"c": "1 sachet = 1 kg",
+"u": "sachet"
+},
+{
+"r": 217,
+"n": "Moutarde forte",
+"f": "Économat",
+"c": "Boîte 5.25 kg",
+"u": "pce"
+},
+{
+"r": 218,
+"n": "Moutarde gros grain",
+"f": "Économat",
+"c": "Boîte 5.25 kg",
+"u": "pce"
+},
+{
+"r": 219,
+"n": "Moutarde Reitzel sachets portions",
+"f": "Économat",
+"c": "Boîte 1",
+"u": "pce"
+},
+{
+"r": 220,
+"n": "Muscade moulu",
+"f": "Économat",
+"c": "1 pot = 450 g",
+"u": "pot"
+},
+{
+"r": 221,
+"n": "Noisettes entières",
+"f": "Économat",
+"c": "1 sachet = 1 kg",
+"u": "sachet"
+},
+{
+"r": 222,
+"n": "Noisettes moulues",
+"f": "Économat",
+"c": "1 sachet = 1 kg",
+"u": "sachet"
+},
+{
+"r": 223,
+"n": "Noix cerneaux",
+"f": "Économat",
+"c": "1 sachet = 1 kg",
+"u": "sachet"
+},
+{
+"r": 224,
+"n": "Noix de cajou",
+"f": "Économat",
+"c": "",
+"u": "kg"
+},
+{
+"r": 225,
+"n": "Origan sec",
+"f": "Économat",
+"c": "1 boîte = 0.25 kg",
+"u": "boîte"
+},
+{
+"r": 226,
+"n": "Oignons frits",
+"f": "Économat",
+"c": "1 paquet = 1 kg",
+"u": "paquet"
+},
+{
+"r": 227,
+"n": "Pain d'épices 350g",
+"f": "Économat",
+"c": "",
+"u": "pce"
+},
+{
+"r": 228,
+"n": "Panna Cotta",
+"f": "Économat",
+"c": "Boîte 1",
+"u": "pce"
+},
+{
+"r": 229,
+"n": "Paprika moulu",
+"f": "Économat",
+"c": "1 boîte = 1 kg",
+"u": "boîte"
+},
+{
+"r": 230,
+"n": "Paprika fumé",
+"f": "Économat",
+"c": "1 boîte = 0.2 kg",
+"u": "boîte"
+},
+{
+"r": 231,
+"n": "Pâte à lasagne",
+"f": "Économat",
+"c": "1 paquet = 0.5 kg",
+"u": "paquet"
+},
+{
+"r": 232,
+"n": "Pignons",
+"f": "Économat",
+"c": "1 sachet = 1 kg",
+"u": "sachet"
+},
+{
+"r": 233,
+"n": "Piment liquide Piri Piri",
+"f": "Économat",
+"c": "1 bouteille = 1 l",
+"u": "bouteille"
+},
+{
+"r": 234,
+"n": "Piment oiseaux",
+"f": "Économat",
+"c": "Sachet 1",
+"u": "pce"
+},
+{
+"r": 235,
+"n": "Pistaches",
+"f": "Économat",
+"c": "1 sachet = 1 kg",
+"u": "sachet"
+},
+{
+"r": 236,
+"n": "Pistaches pâte",
+"f": "Économat",
+"c": "1 boîte = 1 kg",
+"u": "boîte"
+},
+{
+"r": 237,
+"n": "Pois Chiche sec 5kg",
+"f": "Économat",
+"c": "1 pce = 5 kg",
+"u": "pce"
+},
+{
+"r": 238,
+"n": "Poivre blanc moulu",
+"f": "Économat",
+"c": "Sachet 1kg",
+"u": "pce"
+},
+{
+"r": 239,
+"n": "Poivre noir concassé",
+"f": "Économat",
+"c": "Sachet 1kg",
+"u": "pce"
+},
+{
+"r": 240,
+"n": "Poivre vert",
+"f": "Économat",
+"c": "1 boîte = 0.9 kg",
+"u": "boîte"
+},
+{
+"r": 241,
+"n": "Pop corn",
+"f": "Économat",
+"c": "Sachet 5.66kg",
+"u": "pce"
+},
+{
+"r": 242,
+"n": "Poudre de lait",
+"f": "Économat",
+"c": "1 sachet = 0.5 kg",
+"u": "sachet"
+},
+{
+"r": 243,
+"n": "Pulco Citron 70cl",
+"f": "Économat",
+"c": "Bouteille l",
+"u": "pce"
+},
+{
+"r": 244,
+"n": "Purée de pommes de terre",
+"f": "Économat",
+"c": "1 boîte = 4 kg",
+"u": "boîte"
+},
+{
+"r": 245,
+"n": "Quinoa",
+"f": "Économat",
+"c": "1 sachet = 2.5 kg",
+"u": "sachet"
+},
+{
+"r": 246,
+"n": "Raisins secs",
+"f": "Économat",
+"c": "1 sachet = 1 kg",
+"u": "sachet"
+},
+{
+"r": 247,
+"n": "Risotto",
+"f": "Économat",
+"c": "1 sachet = 1 kg",
+"u": "sachet"
+},
+{
+"r": 248,
+"n": "Riz Basmati",
+"f": "Économat",
+"c": "1 sachet = 1 kg",
+"u": "sachet"
+},
+{
+"r": 249,
+"n": "Riz d'Or",
+"f": "Économat",
+"c": "1 pot = 100 g",
+"u": "pot"
+},
+{
+"r": 250,
+"n": "Riz noir",
+"f": "Économat",
+"c": "1 sachet = 0.5 kg",
+"u": "sachet"
+},
+{
+"r": 251,
+"n": "Roux blanc",
+"f": "Économat",
+"c": "Boîte 5kg",
+"u": "pce"
+},
+{
+"r": 252,
+"n": "Sambal Oelec",
+"f": "Économat",
+"c": "1 bidon = 10 kg",
+"u": "bidon"
+},
+{
+"r": 253,
+"n": "Sauce soja",
+"f": "Économat",
+"c": "1 bidon = 5 kg",
+"u": "bidon"
+},
+{
+"r": 254,
+"n": "Sel cuisine iode + flor",
+"f": "Économat",
+"c": "1 boîte = 1 kg",
+"u": "boîte"
+},
+{
+"r": 255,
+"n": "Sel de céleri boîte de 620g",
+"f": "Économat",
+"c": "Boîte 1",
+"u": "pce"
+},
+{
+"r": 256,
+"n": "Sel de mer",
+"f": "Économat",
+"c": "1 sachet = 2.5 kg",
+"u": "sachet"
+},
+{
+"r": 257,
+"n": "Sésame",
+"f": "Économat",
+"c": "1 sachet = 1 kg",
+"u": "sachet"
+},
+{
+"r": 258,
+"n": "Sirop d'érable",
+"f": "Économat",
+"c": "1 bouteille = 1 kg",
+"u": "bouteille"
+},
+{
+"r": 259,
+"n": "Spaghetti",
+"f": "Économat",
+"c": "1 sachet = 1 kg",
+"u": "sachet"
+},
+{
+"r": 260,
+"n": "Spéculos moulu sachet de 750g",
+"f": "Économat",
+"c": "Sachet 1",
+"u": "pce"
+},
+{
+"r": 261,
+"n": "Sucre cristalisé",
+"f": "Économat",
+"c": "1kg",
+"u": "kg"
+},
+{
+"r": 262,
+"n": "Sucre en poudre/glace sachet de 500g",
+"f": "Économat",
+"c": "Sachet 1",
+"u": "pce"
+},
+{
+"r": 263,
+"n": "Sucre gros grains",
+"f": "Économat",
+"c": "1 sachet = 5 kg",
+"u": "sachet"
+},
+{
+"r": 264,
+"n": "Tartelette sucrée grandes",
+"f": "Économat",
+"c": "",
+"u": "pce"
+},
+{
+"r": 265,
+"n": "Tartelette sucrée petites",
+"f": "Économat",
+"c": "",
+"u": "pce"
+},
+{
+"r": 266,
+"n": "Thon boîte",
+"f": "Économat",
+"c": "Boîte",
+"u": "kg"
+},
+{
+"r": 267,
+"n": "Thym",
+"f": "Économat",
+"c": "1 boîte = 250ml",
+"u": "boîte"
+},
+{
+"r": 268,
+"n": "Tomate pelati",
+"f": "Économat",
+"c": "1 boîte = 1 kg",
+"u": "boîte"
+},
+{
+"r": 269,
+"n": "Vanille bâtons",
+"f": "Économat",
+"c": "1 boîte = 0.1 kg",
+"u": "boîte"
+},
+{
+"r": 270,
+"n": "Vinaigre balsamico bidon ede 2lt",
+"f": "Économat",
+"c": "Bidon 1",
+"u": "pce"
+},
+{
+"r": 271,
+"n": "Vinaigre vin blanc",
+"f": "Économat",
+"c": "",
+"u": "l"
+},
+{
+"r": 274,
+"n": "Beurre Café de Paris",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 275,
+"n": "Boulet bœuf",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 276,
+"n": "Boulettes bœuf-porc + sauce Karmeliet",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 277,
+"n": "Carbonnade de bœuf flamande",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 278,
+"n": "Carottes râpée",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 279,
+"n": "Caviar d'aubergine",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 280,
+"n": "Champignons fricassée",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 281,
+"n": "Chanterelles fricassées",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 282,
+"n": "Choucroute choux",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 283,
+"n": "Choucroute viande",
+"f": "Préparations maison",
+"c": "portion",
+"u": "pce"
+},
+{
+"r": 284,
+"n": "Cuisse de lapin portion",
+"f": "Préparations maison",
+"c": "1 portion = 0.3 kg",
+"u": "portion"
+},
+{
+"r": 285,
+"n": "Effiloché de cerf",
+"f": "Préparations maison",
+"c": "1 portion = 0.1 kg",
+"u": "portion"
+},
+{
+"r": 286,
+"n": "Fricassée de poulet menu",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 287,
+"n": "Focaccia",
+"f": "Préparations maison",
+"c": "1 portion = 0.2 kg",
+"u": "portion"
+},
+{
+"r": 288,
+"n": "Gaufre salée",
+"f": "Préparations maison",
+"c": "",
+"u": "pce"
+},
+{
+"r": 289,
+"n": "Guacamole maison",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 290,
+"n": "Hachis Parmentier",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 291,
+"n": "HotDog",
+"f": "Préparations maison",
+"c": "",
+"u": "pce"
+},
+{
+"r": 292,
+"n": "Lasagne",
+"f": "Préparations maison",
+"c": "1 portion = 0.4 kg",
+"u": "portion"
+},
+{
+"r": 293,
+"n": "Légumes veggie mélange pour burger",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 294,
+"n": "Légumes veggie coco",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 295,
+"n": "Masse chorizo",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 296,
+"n": "Masse croquettes de fromage",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 297,
+"n": "Masse fricadelle",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 298,
+"n": "Masse légumes pour moules",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 299,
+"n": "Masse sauce BXL",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 300,
+"n": "Masse tartare bœuf",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 301,
+"n": "Masse tartare saumon",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 302,
+"n": "Mayo-moutarde",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 303,
+"n": "Nuggets poulet maison",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 304,
+"n": "Oignons caramélisés",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 305,
+"n": "Oignons flamiche",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 306,
+"n": "Papet vaudois",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 307,
+"n": "Parmigiana aubergine",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 308,
+"n": "Pesto",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 309,
+"n": "Piment frais",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 310,
+"n": "Poireau étuvé",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 311,
+"n": "Porc Belly",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 312,
+"n": "Porc Cordon bleu",
+"f": "Préparations maison",
+"c": "0.22",
+"u": "pce"
+},
+{
+"r": 313,
+"n": "Potage (courge)",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 314,
+"n": "Pulled beef sachet de 120g",
+"f": "Préparations maison",
+"c": "",
+"u": "pce"
+},
+{
+"r": 315,
+"n": "Pulled pork sachet de 120g",
+"f": "Préparations maison",
+"c": "",
+"u": "pce"
+},
+{
+"r": 316,
+"n": "Quinoa cuit",
+"f": "Préparations maison",
+"c": "",
+"u": "pce"
+},
+{
+"r": 317,
+"n": "Sauce barbecue",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 318,
+"n": "Sauce Bruxelles",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 319,
+"n": "Sauce cocktail",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 320,
+"n": "Sauce lance-flamme",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 321,
+"n": "Sauce miel au vinaigre balsamique",
+"f": "Préparations maison",
+"c": "",
+"u": "l"
+},
+{
+"r": 322,
+"n": "Sauce Nems",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 323,
+"n": "Sauce poivrade",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 324,
+"n": "Sauce bolonaise",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 325,
+"n": "Sauce tomate",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 326,
+"n": "Sauce pork Belly",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 327,
+"n": "Sauce samouraï",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 328,
+"n": "Sauce satay",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 329,
+"n": "Sauce aigre-douce",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 330,
+"n": "Sauce fromage",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 331,
+"n": "Sauce tartare",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 332,
+"n": "Sauce vinaigrette",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 333,
+"n": "Souris d'agneau",
+"f": "Préparations maison",
+"c": "",
+"u": "pce"
+},
+{
+"r": 334,
+"n": "Suprême de poulet",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 335,
+"n": "Tagliatelle",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 336,
+"n": "Tartelette de chicon",
+"f": "Préparations maison",
+"c": "",
+"u": "pce"
+},
+{
+"r": 337,
+"n": "Tomates confites",
+"f": "Préparations maison",
+"c": "",
+"u": "kg"
+},
+{
+"r": 338,
+"n": "Wrap",
+"f": "Préparations maison",
+"c": "",
+"u": "pce"
+},
+{
+"r": 341,
+"n": "Arancini petits",
+"f": "Tapas",
+"c": "",
+"u": "pce"
+},
+{
+"r": 342,
+"n": "Arancini grands",
+"f": "Tapas",
+"c": "",
+"u": "pce"
+},
+{
+"r": 343,
+"n": "Bonbons chèvre",
+"f": "Tapas",
+"c": "",
+"u": "pce"
+},
+{
+"r": 344,
+"n": "Brochette de poulet",
+"f": "Tapas",
+"c": "",
+"u": "kg"
+},
+{
+"r": 345,
+"n": "Couteaux farçis",
+"f": "Tapas",
+"c": "",
+"u": "kg"
+},
+{
+"r": 346,
+"n": "Croquettes fromage",
+"f": "Tapas",
+"c": "",
+"u": "pce"
+},
+{
+"r": 347,
+"n": "Flamiche chicon",
+"f": "Tapas",
+"c": "",
+"u": "pce"
+},
+{
+"r": 348,
+"n": "Fricadelles",
+"f": "Tapas",
+"c": "",
+"u": "pce"
+},
+{
+"r": 349,
+"n": "Houmous maison",
+"f": "Tapas",
+"c": "",
+"u": "kg"
+},
+{
+"r": 350,
+"n": "Nems chorizo piquants",
+"f": "Tapas",
+"c": "",
+"u": "pce"
+},
+{
+"r": 352,
+"n": "Ragoût calamar",
+"f": "Tapas",
+"c": "",
+"u": "kg"
+},
+{
+"r": 353,
+"n": "Samoussa légumes",
+"f": "Tapas",
+"c": "",
+"u": "pce"
+},
+{
+"r": 355,
+"n": "Stick poulet",
+"f": "Tapas",
+"c": "",
+"u": "kg"
+},
+{
+"r": 358,
+"n": "Glace abricot",
+"f": "Glaces",
+"c": "Boîte 2.4lt",
+"u": "bac"
+},
+{
+"r": 359,
+"n": "Glace caramel",
+"f": "Glaces",
+"c": "Boîte 2.4lt",
+"u": "bac"
+},
+{
+"r": 360,
+"n": "Glace Chocolat",
+"f": "Glaces",
+"c": "Boîte 2.4lt",
+"u": "bac"
+},
+{
+"r": 361,
+"n": "Glace Mangue",
+"f": "Glaces",
+"c": "Boîte 2.4lt",
+"u": "bac"
+},
+{
+"r": 362,
+"n": "Glace Pistache",
+"f": "Glaces",
+"c": "Boîte 2.4lt",
+"u": "bac"
+},
+{
+"r": 363,
+"n": "Glace Vanille",
+"f": "Glaces",
+"c": "Boîte 2.4lt",
+"u": "bac"
+},
+{
+"r": 364,
+"n": "Glaces diverses",
+"f": "Glaces",
+"c": "Boîte 2.4lt",
+"u": "bac"
+},
+{
+"r": 367,
+"n": "Fondant au chocolat",
+"f": "Dessert",
+"c": "",
+"u": "pce"
+},
+{
+"r": 368,
+"n": "Gaufre sucrée",
+"f": "Dessert",
+"c": "",
+"u": "pce"
+},
+{
+"r": 369,
+"n": "Merveilleux grand 140g.",
+"f": "Dessert",
+"c": "",
+"u": "pce"
+},
+{
+"r": 372,
+"n": "Fruits rouges mélanges",
+"f": "Surgelés",
+"c": "1 sachet = 1 kg",
+"u": "sachet"
+},
+{
+"r": 373,
+"n": "Fruits de mer",
+"f": "Surgelés",
+"c": "1 sachet = 1 kg",
+"u": "sachet"
+},
+{
+"r": 900,
+"n": "Cardamome moulue",
+"f": "Économat",
+"c": "1 pot = 40 g",
+"u": "pot"
+},
+{
+"r": 901,
+"n": "Haché de veau (fricadelle)",
+"f": "Boucherie et Charcuterie",
+"c": "au poids",
+"u": "kg"
+},
+{
+"r": 902,
+"n": "Chaussons dorés courges-champignons",
+"f": "Tapas",
+"c": "à la pièce",
+"u": "pce"
+},
+{
+"r": 903,
+"n": "Bouilli de bœuf entremêlé (PDJ)",
+"f": "Boucherie et Charcuterie",
+"c": "au poids",
+"u": "kg"
+},
+{
+"r": 904,
+"n": "Côte plate de bœuf Asado (PDJ)",
+"f": "Boucherie et Charcuterie",
+"c": "au poids",
+"u": "kg"
+},
+{
+"r": 905,
+"n": "Cou de porc frais (PDJ)",
+"f": "Boucherie et Charcuterie",
+"c": "au poids",
+"u": "kg"
+},
+{
+"r": 906,
+"n": "Ragoût de porc",
+"f": "Boucherie et Charcuterie",
+"c": "au poids",
+"u": "kg"
+},
+{
+"r": 907,
+"n": "Viande hachée de porc",
+"f": "Boucherie et Charcuterie",
+"c": "au poids",
+"u": "kg"
+},
+{
+"r": 908,
+"n": "Lardons fumés",
+"f": "Boucherie et Charcuterie",
+"c": "au poids",
+"u": "kg"
+},
+{
+"r": 909,
+"n": "Escalopes de poulet",
+"f": "Boucherie et Charcuterie",
+"c": "au poids",
+"u": "kg"
+},
+{
+"r": 910,
+"n": "Saindoux 900 g",
+"f": "Économat",
+"c": "bloc 900 g",
+"u": "pce"
+},
+{
+"r": 911,
+"n": "Reblochon 450 g",
+"f": "Produits laitiers",
+"c": "pièce 450 g",
+"u": "pce"
+},
+{
+"r": 912,
+"n": "Gorgonzola mascarpone 200 g",
+"f": "Produits laitiers",
+"c": "pièce 200 g",
+"u": "pce"
+},
+{
+"r": 913,
+"n": "Roquette",
+"f": "Fruits et Légumes",
+"c": "au poids",
+"u": "kg"
+},
+{
+"r": 914,
+"n": "Chou frisé",
+"f": "Fruits et Légumes",
+"c": "au poids",
+"u": "kg"
+},
+{
+"r": 915,
+"n": "Radis",
+"f": "Fruits et Légumes",
+"c": "au poids",
+"u": "kg"
+},
+{
+"r": 916,
+"n": "Framboises 250 g",
+"f": "Fruits et Légumes",
+"c": "barquette 250 g",
+"u": "pce"
+},
+{
+"r": 917,
+"n": "Fruit de la passion",
+"f": "Fruits et Légumes",
+"c": "au poids",
+"u": "kg"
+},
+{
+"r": 918,
+"n": "Ananas",
+"f": "Fruits et Légumes",
+"c": "pièce",
+"u": "pce"
+},
+{
+"r": 919,
+"n": "Griottes / cerises dénoyautées",
+"f": "Économat",
+"c": "au poids",
+"u": "kg"
+},
+{
+"r": 920,
+"n": "Spätzli",
+"f": "Économat",
+"c": "au poids",
+"u": "kg"
+},
+{
+"r": 921,
+"n": "Tabasco 350 ml",
+"f": "Économat",
+"c": "bouteille",
+"u": "pce"
+},
+{
+"r": 922,
+"n": "Glace café",
+"f": "Glaces",
+"c": "bac 2.4 l",
+"u": "bac"
+},
+{
+"r": 923,
+"n": "Pommes frites blanchies",
+"f": "Préparations maison",
+"c": "au poids",
+"u": "kg"
+},
+{
+"r": 924,
+"n": "Sauce chocolat belge",
+"f": "Préparations maison",
+"c": "au poids",
+"u": "kg"
+},
+{
+"r": 925,
+"n": "Crème chantilly",
+"f": "Préparations maison",
+"c": "au poids",
+"u": "kg"
+}
+],
+"eans": {
+"7610161027070": 211,
+"7610161027087": 219,
+"7610161027230": 207,
+"3434410009716": 206,
+"7610161880521": 217,
+"7610161200374": 218,
+"7610286014276": 201,
+"5200118271032": 205,
+"7611321980020": 8,
+"8436033873939": 188,
+"7640101614077": 269,
+"7610294751040": 195,
+"7610294750982": 160,
+"7610294750975": 198,
+"7610294751125": 238,
+"7610294802469": 169,
+"7610278001383": 261,
+"4012200329467": 226,
+"5060194792261": 182,
+"7610184029709": 200,
+"3275925149203": 180,
+"3278584250013": 185,
+"7610188132023": 163,
+"8005110043109": 268,
+"3142951105018": 186,
+"7610161137038": 271,
+"7611337501349": 256,
+"7610039000020": 254,
+"8033011093893": 196,
+"7610286000392": 168,
+"8017759645538": 247,
+"3498425800058": 227,
+"7610089005648": 228,
+"8711100080060": 213,
+"8850367100026": 208,
+"8585002450753": 193,
+"5010677935005": 14,
+"3045320002935": 187,
+"5410522513257": 184,
+"7610286000460": 204,
+"5011157030401": 248,
+"3228850000521": 154,
+"8710161004213": 252,
+"5601378970794": 183,
+"7610184010080": 215,
+"7610071858191": 249,
+"7610071824097": 166,
+"7610071824110": 199,
+"7610071824172": 220,
+"3760139478015": 137,
+"7610302243512": 263,
+"8436007956934": 190,
+"3278581461108": 165,
+"8436007956705": 229,
+"8436007956743": 191,
+"8712169101420": 65,
+"8711327474000": 363,
+"8712566359103": 360,
+"8712566357499": 359,
+"8721274822823": 362,
+"8711327595842": 358,
+"8711327596313": 361,
+"8711327466890": 364,
+"5609707012351": 131,
+"7610553511705": 130,
+"3363295072501": 76,
+"7640166796220": 126,
+"7640101091045": 135,
+"8000430137217": 136,
+"2990000003416": 341,
+"2990000003423": 342,
+"2990000003430": 343,
+"2990000003447": 344,
+"2990000003454": 345,
+"2990000003461": 346,
+"2990000003478": 347,
+"2990000003485": 348,
+"2990000003492": 349,
+"2990000003508": 350,
+"2990000003522": 352,
+"2990000003539": 353,
+"2990000003553": 355,
+"7627537431041": 900,
+"7617700348207": 12,
+"7610632960585": 111,
+"7610632993040": 104,
+"7610632994481": 118,
+"7610632991121": 90,
+"7610632953341": 97,
+"8400035034049": 110,
+"7612297027740": 148,
+"7610231053503": 204,
+"8585002450883": 172,
+"7610900146291": 127,
+"7610553511750": 130,
+"5201704054251": 132,
+"2941931060009": 91,
+"7613032842840": 212,
+"3294580102019": 297,
+"7610032046988": 264,
+"3760139470972": 96,
+"8850206011711": 253,
+"7610137550106": 13,
+"7610215202996": 194,
+"8057013308304": 236,
+"7640168010010": 183,
+"7610294401105": 177,
+"8076809543002": 231,
+"7610278000515": 262
+},
+"eans_suppr": [
+"001383",
+"212400000831556943",
+"00476401093750182605",
+"0107612297027740152710091082970606282"
+],
+"zones": [
+[
+"Frigos cuisine",
+"cuisine"
+],
+[
+"Congélateurs",
+"cuisine"
+],
+[
+"Économat (sec)",
+"cuisine"
+],
+[
+"Chambre froide",
+"reserve"
+],
+[
+"Cave / réserve",
+"reserve"
+],
+[
+"Autre",
+"reserve"
+]
+]
+}
