@@ -1,8 +1,16 @@
 {
- "id": "2026-12-14",
- "note": "QR Pernod L004TY = Pastis 51 100 cl (ligne 280), pas Bumbu (167). Appris par erreur le 14.12 sur le pad de Julien.",
+ "id": "2026-12-14b",
+ "note": "QR Pernod L004TY = Pastis 51 100 cl (ligne 280), pas Bumbu (167). Appris par erreur le 14.12 sur le pad de Julien. | Fever-Tree Mediterranean (ligne 71) = 20 cl (facture Aligro 03.12), pas 18 cl.",
  "eans": {
   "https://e-label.pernod-ricard.com/L004TY": 280,
   "http://e-label.pernod-ricard.com/L004TY": 280
- }
+ },
+ "articles_add": [
+  {
+   "r": 71,
+   "n": "Fever Tree Mediterrannée",
+   "f": "Minérales",
+   "c": "20"
+  }
+ ]
 }
